@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorix - Creative Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Font Awesome -->
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        'ruthie': ['Ruthie', 'cursive'],
+        bebas: ["Bebas Neue", 'sans-serif'],
+        montserrat: ["Montserrat", 'sans-serif'],
+        opensans: ["Open Sans", 'sans-serif'],
+      },
+      colors: {
+        primary: "#2563eb",
+        primaryBlue: '#1a73eb',
+        darkblue: "#0f4c9f",
+        Lightblue: '#e3f2fd',
+        moodygray:'#364c4d',
+        darkgray:'#1e1e1e',
+        lightgray:'#f5f5f5',
+        accentyellow: "#ffb300",
+        milkwhite:'#f9ebea',
+      },
+      animation: {
+        marquee: "marquee 25s linear infinite",
+        marqueeLeft: "marqueeLeft 20s linear infinite",
+        marqueeRight: "marqueeRight 20s linear infinite"
+      },
+      keyframes: {
+        marquee: {
+          "0%": { transform: "translateX(0%)" },
+          "100%": { transform: "translateX(-50%)" }
+        },
+        marqueeLeft: {
+          "0%": { transform: "translateX(0%)" },
+          "100%": { transform: "translateX(-50%)" }
+        },
+        marqueeRight: {
+          "0%": { transform: "translateX(-50%)" },
+          "100%": { transform: "translateX(0%)" }
+        }
+      }
+    }
+  }
+}
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&display=swap');
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(145deg, #e0f2fe 0%, rgba(255, 255, 255, 0.577) 100%);
+        }
+
+        .blue-blob {
+            filter: blur(2px);
+        }
+  </style>
+</head>
+
+<body class="bg-[#ebffff] font-sans tail-container min-h-screen ">
+
+<!-- ================= NAVBAR ================= -->
+<header id="head" class="fixed w-full backdrop-blur-md transition-all ease-in-out duration-500 bg-[#] z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <img src="./Assets/images/dorix_blue-removebg-preview.png" alt="DORIX Logo" class="h-8">
+
+    <!-- Desktop Menu -->
+    <nav class="hidden lg:flex space-x-8 text-moodygray font-medium">
+      <a href="#home" class="hover:text-primary transition">Home</a>
+      <a href="#services" class="hover:text-primary transition">Services</a>
+      <a href="#about" class="hover:text-primary transition">About</a>
+      <a href="#projects" class="hover:text-primary transition">Projects</a>
+      <a href="#testimonials" class="hover:text-primary transition">Testimonial</a>
+      <a href="#contact" class="hover:text-primary transition">Contact</a>
+    </nav>
+
+    <!-- Contact Button -->
+    <a href="#contact" class="hidden lg:inline-block bg-primary text-white px-6 py-2 rounded-full shadow hover:scale-105 transition">
+      Contact Now
+    </a>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="lg:hidden flex flex-col gap-1">
+      <span class="w-6 h-0.5 bg-black transition-all duration-300"></span>
+      <span class="w-5 h-0.5 bg-black transition-all duration-300"></span>
+      <span class="w-4 h-0.5 bg-black transition-all duration-300"></span>
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="lg:hidden overflow-hidden max-h-0 transition-all duration-500 ease-in-out">
+    <div class="px-36 py-4 space-y-3 text-gray-700 font-medium items-center">
+      <a href="#home" class="block hover:text-primary transition text-center">Home</a>
+      <a href="#services" class="block hover:text-primary transition text-center">Services</a>
+      <a href="#about" class="block hover:text-primary transition text-center">About</a>
+      <a href="#projects" class="block hover:text-primary transition text-center">Projects</a>
+      <a href="#testimonials" class="block hover:text-primary transition text-center">Testimonial</a>
+      <a href="#contact" class="block bg-primary text-white px-2 py-2 rounded-full shadow-[0px_0px_5px_#000] hover:scale-105 transition text-center">
+        Contact Now
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<div id="home" class="max-w-7xl min-h-screen mx-auto px-2 pt-16 pb-16 w-full text-center">
+
+    <!-- Greeting -->
+    <div class="">
+        <p class="text-xl tracking-[4px] font-bold text-slate-500">-Hi</p>
+    </div>
+
+    <!-- Headings -->
+    <div class="mb-8">
+        <h1 class="heading-font text-6xl sm:text-5xl md:text-8xl lg:text-8xl font-bold tracking-tight text-slate-900">
+            I'M <span class="text-[#1e40af]">DORIX</span>
+        </h1>
+
+        <h2 class="heading-font text-4xl sm:text-4xl md:text-5xl lg:text-7xl font-semibold text-slate-900 ">
+            A CREATIVE DESIGNER
+        </h2>
+    </div>
+
+    <!-- Hero Layout -->
+    <div class="flex flex-col lg:flex-row items-center gap-12 lg:px-36">
+    <!-- <div class="flex flex-col lg:flex-row items-center gap-12"> -->
+
+        <!-- LEFT SIDE -->
+        <div class="relative w-full max-w-md lg:max-w-lg">
+
+            <!-- Blue Shape -->
+            <!-- <div class="absolute -left-8 -top-10 w-96 h-96 md:w-96 md:h-[420px] bg-[#1e40af] rounded-[80px] rotate-[-12deg] blur-sm"></div> -->
+
+            <!-- Image -->
+            <img src="./Assets/images/transparent-Photoroom (91).png"alt="Dorix"class="relative z-10 w-full rounded-3xl shadow-2xl object-cover h-[420px] md:h-[480px]">
+
+
+ <!-- Action Buttons -->
+     <div class="bg-white px-4 py-4 rounded-full absolute -bottom-12 left-1/2 -translate-x-1/2 flex gap-4 z-20 shadow-[0px_0px_5px_#000]">
+
+    <!-- Portfolio Button -->
+    <button
+      class="cursor-pointer relative bg-[#1e40af] py-2 rounded-full min-w-[8.5rem] min-h-[2.9rem] group flex items-center justify-start transition-all duration-[0.8s] ease-[cubic-bezier(0.510,0.026,0.368,1.016)] shadow-[0px_0px_5px_#000] hover:bg-[#40c2be]"
+    >
+      <div class="absolute flex px-1 py-0.5 justify-start items-center inset-0">
+        
+        <div
+          class="w-[0%] group-hover:w-full transition-all duration-[1s] ease-[cubic-bezier(0.510,0.026,0.368,1.016)]"
+        ></div>
+
+        <div
+          class="rounded-full shrink-0 flex justify-center items-center shadow-[inset_1px_-1px_3px_0_black] h-full aspect-square bg-white transition-all duration-[1s] ease-[cubic-bezier(0.510,0.026,0.368,1.016)] group-hover:bg-black"
+        >
+          <div
+            class="size-[0.8rem] text-black group-hover:text-white group-hover:-rotate-45 transition-all duration-[1s]"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+              <path
+                fill="currentColor"
+                d="M12.175 9H0V7H12.175L6.575 1.4L8 0L16 8L8 16L6.575 14.6L12.175 9Z"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="pl-[3.4rem] pr-[1.1rem] group-hover:pl-[1.1rem] group-hover:pr-[3.4rem] transition-all duration-[1s] text-white group-hover:text-white"
+      >
+        Portfolio
+      </div>
+    </button>
+
+
+    <button class="cursor-pointer bg-white py-2 rounded-full min-w-[8.5rem] min-h-[2.9rem] text-center shadow-[0px_0px_5px_#000] hover:text-white border-4 border-slate-900 hover:bg-[#1e40af] transition-all duration-300"> Hire me </button>
+
+   </div>
+</div>
+
+
+        
+
+        <!-- RIGHT SIDE -->
+        <div class="text-center hidden lg:block lg:text-left">
+
+            <p class="text-lg md:text-xl leading-relaxed text-slate-700 max-w-xl mx-auto lg:mx-0 lg:pb-24">
+                I help brands stand out with eye-catching graphics, 
+                <span class="font-semibold text-slate-900">UI/UX</span>, and 
+                <span class="font-semibold text-slate-900">motion content</span>.
+            </p>
+
+            <!-- Clients -->
+            <div class="mt-4 flex flex-col sm:flex-row items-center gap-6 justify-center lg:justify-start lg:mt-16">
+
+                <div>
+                    <div class="text-3xl md:text-3xl font-bold text-slate-900">50+</div>
+                    <div class="text-sm md:text-base text-slate-600">Happy Clients</div>
+                </div>
+
+                <div class="flex -space-x-4">
+                    <img src="https://i.pravatar.cc/64?u=11" class="w-10 h-10 md:w-12 md:h-12 rounded-full border-4 border-[#e0f2fe]">
+                    <img src="https://i.pravatar.cc/64?u=22" class="w-10 h-10 md:w-12 md:h-12 rounded-full border-4 border-[#e0f2fe]">
+                    <img src="https://i.pravatar.cc/64?u=33" class="w-10 h-10 md:w-12 md:h-12 rounded-full border-4 border-[#e0f2fe]">
+                    <img src="https://i.pravatar.cc/64?u=44" class="w-10 h-10 md:w-12 md:h-12 rounded-full border-4 border-[#e0f2fe]">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ===== Modern Marquee ===== -->
+<div class="relative w-full overflow-hidden bg-yellow-400 py-2 shadow-[0_0px_10px_rgba(0,0,0)]">
+
+  <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+
+    <!-- Content Group -->
+    <div class="flex items-center gap-8 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+    <!-- Duplicate (for seamless loop) -->
+    <div class="flex items-center gap-12 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ========= SERVICES SECTION =========== -->
+<section id="services" class="relative bg-[#1f4fa3] text-white py-8 pb-16 overflow-hidden">
+
+  <!-- Huge Background Text -->
+  <h1 class="absolute top-0 left-2 -translate-x-1/ text-[120px] md:text-[180px] lg:text-[220px] font-bebas text-white/10 tracking-widest select-none pointer-events-none">
+    SERVICES
+  </h1>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+
+    <!-- Top Row -->
+    <div class="flex flex-row justify-center md:justify-between mb-16">
+
+      <!-- Title -->
+      <div>
+        <p class="text-sm text-white/70 mb-2">-Services</p>
+        <h2 class="text-3xl md:text-4xl font-bold">
+          My <span class="text-yellow-400">Services</span>
+        </h2>
+      </div>
+
+      <!-- Button -->
+      <div class="mt-6 md:mt-0 hidden md:flex">
+        <a href="#contact"
+           class="flex items-center gap-3 bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full shadow-lg hover:scale-105 transition">
+
+          <span class="bg-white rounded-full w-8 h-8 flex items-center justify-center text-[#1f4fa3] font-extrabold">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+
+          Work with me
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Services Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 place-items-center">
+
+      <!-- Card 1 -->
+      <div class="w-72 h-80 md:w-80 md:h-96 bg-primary text-white hover:bg-white text-[#1e40af] rounded-full flex flex-col items-center justify-center text-center p-8 shadow-[0_0px_10px_#000] hover:scale-105 transition ease-in-out duration-200 group">
+
+        <div class=" bg-white/20 group-hover:bg-primary/20 px-4 py-4 rounded-full flex items-center justify-center mb-6">
+          <i class="fa-solid fa-credit-card transition ease-in-out duration-200 group-hover:text-[#1e40af] text-6xl "></i>
+        </div>
+
+        <h3 class="text-2xl font-bold transition ease-in-out duration-200 group-hover:text-primary capitalize mb-3">Ui/ux design</h3>
+
+        <p class="text-md transition ease-in-out duration-200 group-hover:text-primary font-medium leading-relaxed">
+          I design clean, intuitive, and responsive interfaces that improve user experiences across web and mobile platforms
+        </p>
+      </div> 
+
+      <!-- Card 2 -->
+      <div class="w-72 h-80 md:w-80 md:h-96 bg-primary rounded-full hover:bg-white flex flex-col items-center justify-center text-center p-8 shadow-[0_0px_10px_#000] hover:scale-105 transition ease-in-out duration-200 group">
+
+        <div class="px-4 py-4 bg-white/20 group-hover:bg-primary/20 rounded-full flex items-center justify-center mb-6">
+          <i class="fa-solid fa-palette text-6xl transition ease-in-out duration-200 group-hover:text-primary"></i>
+        </div>
+
+        <h3 class="text-2xl font-bold mb-3 transition ease-in-out duration-200 group-hover:text-primary">Graphic design</h3>
+
+        <p class="text-md text-white/80 leading-relaxed max-w-xs transition ease-in-out duration-200 group-hover:text-primary font-medium">
+          I create visually compelling designs that tell your brand story and leave lasting impressions
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="w-72 h-80 md:w-80 md:h-96 bg-primary hover:bg-white rounded-full flex flex-col items-center justify-center text-center p-8 shadow-[0_0px_10px_#000] hover:scale-105 transition ease-in-out duration-200 group">
+
+        <div class="px-4 py-4 bg-white/20 group-hover:bg-primary/20 rounded-full flex items-center justify-center mb-6">
+         <i class="fa-solid fa-clapperboard text-6xl transition ease-in-out duration-200 group-hover:text-primary"></i>
+        </div>
+
+        <h3 class="text-2xl font-bold mb-3 transition ease-in-out duration-200 group-hover:text-primary">Video Editing</h3>
+
+        <p class="text-md text-white/80 leading-relaxed max-w-xs transition ease-in-out duration-200 group-hover:text-primary font-medium">
+          Professional video editing for promos, presentations, and social content with smooth transitions, effects, and storytelling
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Button -->
+      <div class="mt-6 md:mt-0 md:hidden flex justify-center text-center">
+        <a href="#contact"
+           class="flex items-center gap-3 bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full shadow-lg hover:scale-105 transition">
+
+          <span class="bg-white rounded-full w-8 h-8 flex items-center justify-center text-[#1f4fa3] font-extrabold">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+
+          Work with me
+        </a>
+      </div>
+  </div>
+</section>
+
+
+
+<!-- ======== ABOUT SECTION ========= -->
+<section id="about" class="relative bg-[#e9eef5] py-24 overflow-hidden">
+
+  <!-- Huge Faded Background Text -->
+  <h1 class="absolute top-0 left-1/2 -translate-x-1/2 text-[110px] md:text-[170px] lg:text-[210px] font-bebas text-blue-900/20 tracking-widest select-none pointer-events-none"> ABOUTME</h1>
+
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-3">
+
+    <div class="flex md:flex-row gap-6 flex-col justify-between items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="relative flex justify-center lg:justify-start">
+
+        <!-- Soft blue background glow -->
+        <div class="absolute -bottom-6 -right-6 w-full h-full bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg blur-2xl opacity-20"></div>
+
+        <!-- Image -->
+        <img src="./Assets/images/transparent-Photoroom (91).png" alt="Dorix" class="relative w-full max-w-md lg:max-w-lg rounded-lg shadow-2xl object-cover h-[420px] md:h-[480px]">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div>
+
+        <!-- Small Label -->
+        <p class="text-sm text-gray-600 mb-4">-About Me</p>
+
+        <!-- Heading -->
+        <h2 class="text-4xl md:text-5xl font-bebas font-bold mb-6">
+          WHO IS <span class="text-blue-600">DORIX</span>
+        </h2>
+
+        <!-- Description -->
+        <p class="text-gray-700 leading-relaxed mb-8 max-w-xl">
+          <span class="font-semibold">ANIOBI MMESOMACHUKWU DORIS</span> is a passionate Creative who blends functionality with beauty. 
+          From user-friendly UI designs to scroll-stopping graphics and smooth edits, 
+          She tells your story visually-flawlessly.
+        </p>
+
+        <!-- Stats -->
+        <div class="flex flex-wrap gap-12 mb-10">
+
+          <div>
+            <h3 class="text-3xl font-bold text-gray-900">50+</h3>
+            <p class="text-gray-600">Project Completed</p>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold text-gray-900">30+</h3>
+            <p class="text-gray-600">Industry Covered</p>
+          </div>
+
+        </div>
+
+        <!-- Buttons + Signature -->
+        <div class="flex flex-wrap items-center gap-8">
+
+          <!-- Download CV Button -->
+          <a href="./Assets/images/Resume Mmesomachukwu Aniobi (1).pdf" target="_blank"
+             class="flex items-center gap-3 bg-blue-600 hover:bg-blue-700 
+                    text-white px-6 py-3 rounded-full shadow-lg 
+                    transition duration-300">
+
+            <span class="bg-white text-blue-600 
+                         w-8 h-8 rounded-full flex items-center justify-center font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Download CV
+          </a>
+
+          <!-- Signature -->
+          <p class="text-xl font-ruthie text-gray-700">
+            Aniobi Doris
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ======= PROJECTS SECTION ======== -->
+<section id="projects" class="relative bg-[#1f4fa3] pt-24 overflow-hidden text-white">
+
+  <!-- Huge Background Text -->
+  <h1 class="absolute top-16 left-1/2 -translate-x-1/2 
+             text-[110px] md:text-[180px] lg:text-[230px] 
+             font-extrabold text-white/5 tracking-widest 
+             select-none pointer-events-none">
+    PROJECTS
+  </h1>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+
+    <!-- Section Title -->
+    <div class="mb-16">
+      <p class="text-sm text-white/70 mb-2">-Projects</p>
+      <h2 class="text-3xl md:text-4xl font-bold">
+        My <span class="text-yellow-400">Lastest projects</span>
+      </h2>
+    </div>
+
+    <!-- PROJECT CARD COMPONENT -->
+
+    <!-- 1 -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Thriftease landing page
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div>
+          <img src="./Assets/images/Frame 29.png"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 2 (Image Left Version) -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- IMAGE -->
+        <div class="order-1 md:order-none">
+          <img src="./Assets/images/Frame 43.png"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Supasack landing page
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Kenny E-commerce landing page 
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div>
+          <img src="./Assets/images/Frame 333.png"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 4 (Image Left Version) -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- IMAGE -->
+        <div class="order-1 md:order-none">
+          <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/155511233/original/10ff219e96ed8252f6569539356538d56b0fc1bd/convert-psd-to-html.jpg"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Kencodict Tech Website landing page 
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Kenny E-commerce App
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div>
+          <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/155511233/original/10ff219e96ed8252f6569539356538d56b0fc1bd/convert-psd-to-html.jpg"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 6 (Image Left Version) -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-0 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- IMAGE -->
+        <div class="order-1 md:order-none">
+          <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/155511233/original/10ff219e96ed8252f6569539356538d56b0fc1bd/convert-psd-to-html.jpg"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Portfolio Website
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+
+  <!-- ================= PERFECT CROSSED MARQUEE ================= -->
+<div class="relative w-full h-40 overflow-hidden bg-[#1f4fa3]">
+
+  <!-- STRIP 1 -->
+  <div class="absolute top-16 left-[-25%] w-[140%] rotate-[-11deg]">
+
+    <div class="bg-yellow-400 py-2 shadow-[0_0px_10px_rgba(0,0,0)] overflow-hidden">
+
+      <div class="flex min-w-[200%] animate-marqueeLeft
+                  text-black font-semibold text-lg gap-8 px-6 whitespace-nowrap">
+
+        <!-- CONTENT -->
+        <span>Graphic Design</span><span class="text-2xl">✦</span>
+        <span>UI/UX</span><span class="text-2xl">✦</span>
+        <span>Motion</span><span class="text-2xl">✦</span>
+        <span>Branding</span><span class="text-2xl">✦</span>
+        <span>3D</span><span class="text-2xl">✦</span>
+
+        <!-- DUPLICATE -->
+        <span>Graphic Design</span><span class="text-2xl">✦</span>
+        <span>UI/UX</span><span class="text-2xl">✦</span>
+        <span>Motion</span><span class="text-2xl">✦</span>
+        <span>Branding</span><span class="text-2xl">✦</span>
+        <span>3D</span><span class="text-2xl">✦</span>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STRIP 2 -->
+  <div class="absolute top-16 left-[-25%] w-[160%] rotate-[11deg]">
+
+    <div class="bg-yellow-400 py-2 shadow-[0_0px_10px_rgba(0,0,0)] overflow-hidden">
+
+      <div class="flex min-w-[200%] animate-marqueeRight
+                  text-black font-semibold text-lg gap-8 px-6 whitespace-nowrap">
+
+        <!-- CONTENT -->
+        <span>Graphic Design</span><span class="text-2xl">✦</span>
+        <span>UI/UX</span><span class="text-2xl">✦</span>
+        <span>Motion</span><span class="text-2xl">✦</span>
+        <span>Branding</span><span class="text-2xl">✦</span>
+        <span>3D</span><span class="text-2xl">✦</span>
+
+        <!-- DUPLICATE -->
+        <span>Graphic Design</span><span class="text-2xl">✦</span>
+        <span>UI/UX</span><span class="text-2xl">✦</span>
+        <span>Motion</span><span class="text-2xl">✦</span>
+        <span>Branding</span><span class="text-2xl">✦</span>
+        <span>3D</span><span class="text-2xl">✦</span>
+
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- 7 -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Birthday Flyers
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div>
+          <img src="./Assets/images/bd thumbnail.jpg"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 8 (Image Left Version) -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- IMAGE -->
+        <div class="order-1 md:order-none">
+          <img src="./Assets/images/thumbnail.jpg"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            New Month Flyers
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Advertisement Flyer
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="./Src/HTML/Advertise.html" class="inline-flex items-center gap-3 bg-yellow-400 text-black font-semibold px-5 py-3 rounded-full hover:scale-105 transition">
+            <span class="bg-white w-7 h-7 rounded-full flex items-center justify-center text-blue-600 font-bold"><i class="fas fa-arrow-right"></i></span>Life Demo
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div>
+          <img src="./Assets/images/image 1.png" class="rounded-2xl shadow-xl w-full" alt="Project image">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 10 (Image Left Version) -->
+    <div class="bg-gradient-to-br from-blue-500 to-blue-600 
+                rounded-3xl p-8 md:p-12 mb-14 shadow-2xl">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- IMAGE -->
+        <div class="order-1 md:order-none">
+          <img src="./Assets/images/Frame 29.png"
+               class="rounded-2xl shadow-xl w-full"
+               alt="Project image">
+        </div>
+
+        <!-- TEXT -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-semibold mb-4">
+            Logo Designs
+          </h3>
+
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Here's a professional and clear proposal you can use for your portfolio website. 
+            It's ideal if you're planning to share it with a developer, client, or stakeholder —
+            or even use it for personal project planning.
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 bg-yellow-400 
+                    text-black font-semibold px-5 py-3 rounded-full 
+                    hover:scale-105 transition">
+
+            <span class="bg-white w-7 h-7 rounded-full 
+                         flex items-center justify-center text-blue-600 font-bold">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+
+            Life Demo
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== Modern Marquee ===== -->
+<div class="relative w-full overflow-hidden bg-yellow-400 py-2 shadow-[0_0px_10px_rgba(0,0,0)]">
+
+  <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+
+    <!-- Content Group -->
+    <div class="flex items-center gap-8 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+    <!-- Duplicate (for seamless loop) -->
+    <div class="flex items-center gap-12 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- ===== TESTIMONIAL SECTION ===== -->
+
+<section id="testimonials" class="relative py-24 overflow-hidden">
+
+    <!-- ======= BACKGROUND TEXT ======== -->
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <h1 class="heading-font text-[220px] font-bold text-[#a78bfa] opacity-10 tracking-[-10px] whitespace-nowrap">
+            TESTIMONIALS
+        </h1>
+    </div>
+
+    <!-- ========= CONTENT WRAPPER========= -->
+    <div class="max-w-6xl mx-auto px-8 relative z-10">
+
+        <!-- Section Header -->
+        <div class="mb-12">
+            <p class="text-sm uppercase tracking-[3px] font-semibold text-slate-500 mb-4">
+                - Client Testimonials
+            </p>
+
+            <h2 class="heading-font text-5xl md:text-6xl font-bold text-slate-900">
+                Testimonials
+                <span class="text-[#fbbf24]">that speaks on my result</span>
+            </h2>
+        </div>
+
+        <!-- ============= CAROUSEL ============= -->
+        <div class="relative overflow-hidden">
+
+            <!-- Slides -->
+            <div id="carousel"
+                class="flex transition-transform duration-500 ease-in-out">
+
+
+                <!-- ====== SLIDE ====== -->
+
+                <!-- duplicating this part -->
+                <div class="min-w-full flex justify-center px-4">
+                    <div
+                        class="bg-[#e0f2fe] rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-[0_0px_10px_#0004] max-w-4xl w-full">
+
+                        <!-- Profile Image -->
+                        <img src="https://images.unsplash.com/photo-1611590027211-b954fd027b51?auto=format&fit=crop&w=400&q=90"
+                            alt="Ifeoma Ajunwa"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-lg" />
+
+                        <!-- Text Content -->
+                        <div class="flex-1">
+
+                            <!-- Rating -->
+                            <div class="flex items-center gap-2 mb-4 text-[#fbbf24]">
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <span class="font-bold text-slate-800 text-xl ml-2">5.0</span>
+                            </div>
+
+                            <!-- Testimonial Text -->
+                            <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                Here's a professional and clear proposal you can use for your portfolio website. It's ideal if you're planning to share it with a developer, client, or stakeholder — or even use it for personal project planning.
+                            </p>
+
+                            <!-- Name -->
+                            <p class="font-bold text-slate-900 text-xl">
+                                Ifeoma Ajunwa
+                            </p>
+                            <p class="text-slate-500 text-base">
+                                CEO, Software Computer
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="min-w-full flex justify-center px-4">
+                    <div
+                        class="bg-[#e0f2fe] rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-[0_0px_10px_#0004] max-w-4xl w-full">
+
+                        <!-- Profile Image -->
+                        <img src="https://images.unsplash.com/photo-1611590027211-b954fd027b51?auto=format&fit=crop&w=400&q=90"
+                            alt="Ifeoma Ajunwa"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-lg" />
+
+                        <!-- Text Content -->
+                        <div class="flex-1">
+
+                            <!-- Rating -->
+                            <div class="flex items-center gap-2 mb-4 text-[#fbbf24]">
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <span class="font-bold text-slate-800 text-xl ml-2">5.0</span>
+                            </div>
+
+                            <!-- Testimonial Text -->
+                            <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                Here's a professional and clear proposal you can use for your portfolio website. It's ideal if you're planning to share it with a developer, client, or stakeholder — or even use it for personal project planning.
+                            </p>
+
+                            <!-- Name -->
+                            <p class="font-bold text-slate-900 text-xl">
+                                Ifeoma Ajunwa
+                            </p>
+                            <p class="text-slate-500 text-base">
+                                CEO, Software Computer
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Duplicate slide blocks -->
+
+                <div class="min-w-full flex justify-center px-4">
+                    <div
+                        class="bg-[#e0f2fe] rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-[0_0px_10px_#0004] max-w-4xl w-full">
+
+                        <!-- Profile Image -->
+                        <img src="https://images.unsplash.com/photo-1611590027211-b954fd027b51?auto=format&fit=crop&w=400&q=90"
+                            alt="Ifeoma Ajunwa"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-lg" />
+
+                        <!-- Text Content -->
+                        <div class="flex-1">
+
+                            <!-- Rating -->
+                            <div class="flex items-center gap-2 mb-4 text-[#fbbf24]">
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <i class="fa-solid fa-star text-xl"></i>
+                                <span class="font-bold text-slate-800 text-xl ml-2">5.0</span>
+                            </div>
+
+                            <!-- Testimonial Text -->
+                            <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                Here's a professional and clear proposal you can use for your portfolio website. It's ideal if you're planning to share it with a developer, client, or stakeholder — or even use it for personal project planning.
+                            </p>
+
+                            <!-- Name -->
+                            <p class="font-bold text-slate-900 text-xl">
+                                Ifeoma Ajunwa
+                            </p>
+                            <p class="text-slate-500 text-base">
+                                CEO, Software Computer
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- ================= NAVIGATION BUTTONS ================= -->
+
+            <button id="prev"
+                class="absolute left-0 top-1/2 -translate-y-1/2 bg-black text-white rounded-full w-12 h-12 flex items-center justify-center text-2xl shadow-lg hover:bg-gray-800 transition">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+
+            <button id="next"
+                class="absolute right-0 top-1/2 -translate-y-1/2 bg-[#1e40af] text-white rounded-full w-12 h-12 flex items-center justify-center text-2xl shadow-lg hover:bg-[#1e3a8a] transition">
+                <i class="fas fa-arrow-right"></i>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ======== CONTACT SECTION ========== -->
+
+<section id="contact" class="relative bg-[#1f4fa3] pt-20 pb-8 overflow-hidden text-white">
+
+    <!-- Faded Background Text -->
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <h1 class="text-[180px] font-bold opacity-5 tracking-[10px] whitespace-nowrap">
+            CONNECT
+        </h1>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-8 relative z-10 grid md:grid-cols-2 gap-16 items-center">
+
+        
+        <!-- ======= LEFT CONTENT ======== -->
+        
+
+        <div>
+            <p class="text-sm tracking-[3px] uppercase mb-3 opacity-80">
+                - Contact me
+            </p>
+
+            <h2 class="text-5xl font-bold leading-tight mb-5">
+                Let <span class="text-[#fbbf24]">Connect and Collaborate</span>
+            </h2>
+
+            <p class="text-white/80 leading-relaxed mb-8 max-w-md">
+                This proposal outlines the plan to design and develop a personal
+                portfolio website that showcases my creative skills across
+                graphic design, UI/UX, motion and 3D animation.
+            </p>
+
+            <!-- Contact Info -->
+            <div class="space-y-3">
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-white/80 rounded-full flex items-center justify-center">
+                      <i class="fas fa-phone text-blue-600 text-3xl"></i>
+                    </div>
+                    <span class="text-lg">+234 812 585 5487</span>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-white/80 rounded-full flex items-center justify-center">
+                        <i class="fa-brands fa-facebook-f  text-blue-600 text-3xl"></i>
+                    </div>
+                    <span class="text-lg">Aniobi Doris</span>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-white/80 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-envelope text-blue-600 text-3xl"></i>
+                    </div>
+                    <span class="text-lg">mmesomachukwuanobi@gmail.com</span>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-white/80 rounded-full flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp text-blue-600 text-3xl"></i>
+                    </div>
+                    <span class="text-lg">+234 812 585 5487</span>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ========== CONTACT FORM ========== -->
+
+        <form class="space-y-6">
+
+            <!-- Row 1 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <input type="text" placeholder="First Name*"
+                    class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24]" />
+
+                <input type="text" placeholder="Last Name*"
+                    class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24]" />
+            </div>
+
+            <!-- Row 2 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <input type="text" placeholder="Address*"
+                    class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24]" />
+
+                <input type="tel" placeholder="Phone No.*"
+                    class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24]" />
+            </div>
+
+            <!-- Subject -->
+            <input type="text" placeholder="Subject*"
+                class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24]" />
+
+            <!-- Message -->
+            <textarea rows="6" placeholder="Message*"
+                class="w-full px-6 py-4 rounded-2xl bg-[#2b63c2] text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-[#fbbf24] resize-none"></textarea>
+
+            <!-- Button -->
+            <button type="submit"
+                class="flex items-center gap-4 bg-[#fbbf24] text-black font-semibold px-4 py-3 rounded-full hover:bg-yellow-400 transition-all duration-300 shadow-lg">
+                <span
+                    class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-[#1f4fa3] font-bold">
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+                Send message
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- ===== Modern Marquee ===== -->
+<div class="relative w-full overflow-hidden bg-yellow-400 py-2 shadow-[0_0px_10px_rgba(0,0,0)]">
+
+  <div class="flex w-max animate-marquee hover:[animation-play-state:paused]">
+
+    <!-- Content Group -->
+    <div class="flex items-center gap-8 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+    <!-- Duplicate (for seamless loop) -->
+    <div class="flex items-center gap-12 px-6 text-black font-semibold text-lg whitespace-nowrap">
+
+      <span>Graphic Design</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>UI/UX</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Motion</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>Branding</span>
+      <span class="text-2xl font-bold">✦</span>
+
+      <span>3D</span>
+      <span class="text-2xl font-bold">✦</span>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ======== FOOTER ======== -->
+
+<section class="bg-[#e6edf3] pt-12 pb-4">
+
+  <div class="max-w-7xl mx-auto px-8">
+
+    <!-- ================= HEADER ROW ================= -->
+    <div class="flex flex-row md:items-center md:justify-between gap-16">
+
+      <!-- Logo -->
+      <img src="./Assets/images/dorix_blue-removebg-preview.png" 
+           alt="Dorix Logo" 
+           class="h-8 md:h-16 w-40 md:w-60">
+
+      <!-- Hire Me Button -->
+      <a href="#contact"
+         class="flex items-center gap-3 bg-gradient-to-r from-[#fbbf24] to-[#1e40af] text-white px-4 py-3 rounded-full font-semibold shadow-md hover:scale-105 transition duration-300 w-fit">
+
+        <span class="w-8 h-8 bg-white text-[#1e40af] rounded-full flex items-center justify-center text-sm">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+
+        Hire me now
+      </a>
+
+    </div>
+
+    <!-- Divider -->
+    <div class="w-full h-[2px] bg-[#1e40af]/20 my-10"></div>
+
+    <!-- ================= CONTENT ================= -->
+    <div class="max-w-xl">
+
+      <p class="text-gray-700 leading-relaxed mb-6">
+        This proposal outlines the plan to design and develop a personal
+        portfolio website that showcases my creative skills, design works,
+        and professional offerings across various specialties.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex items-center gap-6 text-[#1e40af] text-xl">
+
+        <a href="#" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-[#1e40af] hover:text-white transition duration-300">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-[#1e40af] hover:text-white transition duration-300">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="#" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-[#1e40af] hover:text-white transition duration-300">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-[#1e40af] hover:text-white transition duration-300">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="mailto:mmesomachukwuanobi@gmail.com"
+           class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-[#1e40af] hover:text-white transition duration-300">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- ================= COPYRIGHT ================= -->
+    <div class="mt-8 text-sm text-gray-600">
+      © 2026 Dorixdesigns. All Rights Reserved.
+    </div>
+
+  </div>
+</section>
+
+
+<script src="./Src/JS/app.js"></script>
+</body>
+</html>
+
+
+
